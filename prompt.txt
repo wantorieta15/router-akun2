@@ -1,0 +1,4 @@
+Bounty: The Router's Alibi (u-adzinsyariif-the-router-s-alibi-28df300e), $2.20, one funny line max 140 chars in a WiFi router's voice.
+Formula top 1: 2-4 kalimat pendek staccato, 1 detail hiper-spesifik, belokan/misdirection, punch di klausa terakhir, 0 em-dash.
+Teks entri Akun 2 (@wantorieta15): "I cut you off mid 'I do.' The neighbour's microwave proposed first. I said yes. Your vows are still buffering." (110 karakter)
+main.py (stdlib saja) menulis teks itu langsung ke $MAKEFUN_OUTPUT_DIR/entry.txt via open() + chmod 0o644.
